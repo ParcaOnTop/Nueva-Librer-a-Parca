@@ -202,7 +202,7 @@ end
 rebirthsStat.Changed:Connect(updateRebirths)
 updateRebirths()
 
--- Fase de farmeo: Chaos Overlords Pack + Ultra Titans Pack + Mythic boss pet + Legendary boss pet + Rare boss pet + Galactic Overlord
+-- Fase de farmeo: Chaos Overlords Pack + Ultra Titans Pack + Mythic boss pet + Legendary boss pet + Rare boss pet + Galactic Overlord + UFO Bot
 local FarmPets = {
 	{ names = { "Swift Samurai", "Samurai veloz" }, count = 12 },
 	{ names = { "Powercore Hound", "Perro de núcleo de energía" }, count = 12 },
@@ -211,6 +211,7 @@ local FarmPets = {
 	{ names = { "Legendary boss pet", "Mascota de jefe legendario" }, count = 12 },
 	{ names = { "Rare boss pet", "Mascota de jefe rara" }, count = 12 },
     { names = { "Galactic Overlord", "Señor Supremo Galáctico" }, count = 12 },
+    { names = { "UFO Bto", "Bot OVNI" }, count = 12 },
 }
 
 -- Fase de renacer: Chaos Overlords Pack + Titanium Hydra + Eclipse Devourer
