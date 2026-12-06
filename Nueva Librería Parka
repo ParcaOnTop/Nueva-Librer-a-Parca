@@ -1,5 +1,5 @@
 local a = {
-    main_color = Color3.fromRGB(138, 3, 3), -- Rojo sangre intenso
+    main_color = Color3.fromRGB(165, 8, 15),
     min_size = Vector2.new(400, 300),
     toggle_key = Enum.KeyCode.RightShift,
     can_resize = true
@@ -117,8 +117,8 @@ local windowGradient = Instance.new("UIGradient")
 windowGradient.Parent = e
 windowGradient.Rotation = 0
 windowGradient.Color = ColorSequence.new({
-    ColorSequenceKeypoint.new(0, Color3.fromRGB(138, 3, 3)),
-    ColorSequenceKeypoint.new(1, Color3.fromRGB(85, 0, 0))
+    ColorSequenceKeypoint.new(0, Color3.fromRGB(165, 8, 15)),
+    ColorSequenceKeypoint.new(1, Color3.fromRGB(110, 4, 8))
 })
 e.ImageTransparency = 0.3
 f.Name = "Resizer"
@@ -131,7 +131,7 @@ f.Position = UDim2.new(1, -20, 1, -20)
 f.Size = UDim2.new(0, 20, 0, 20)
 g.Name = "Bar"
 g.Parent = e
-g.BackgroundColor3 = Color3.fromRGB(138, 3, 3)
+g.BackgroundColor3 = Color3.fromRGB(165, 8, 15)
 g.BorderSizePixel = 0
 g.Position = UDim2.new(0, 0, 0, 5)
 g.Size = UDim2.new(1, 0, 0, 15)
@@ -139,8 +139,8 @@ local barGradient = Instance.new("UIGradient")
 barGradient.Parent = g
 barGradient.Rotation = 0
 barGradient.Color = ColorSequence.new({
-    ColorSequenceKeypoint.new(0, Color3.fromRGB(138, 3, 3)),
-    ColorSequenceKeypoint.new(1, Color3.fromRGB(85, 0, 0))
+    ColorSequenceKeypoint.new(0, Color3.fromRGB(165, 8, 15)),
+    ColorSequenceKeypoint.new(1, Color3.fromRGB(110, 4, 8))
 })
 h.Name = "Toggle"
 h.Parent = g
@@ -150,15 +150,15 @@ h.Position = UDim2.new(0, 5, 0, -2)
 h.Rotation = 0
 h.Size = UDim2.new(0, 20, 0, 20)
 h.ZIndex = 2
-h.Image = "https://www.roblox.com/Thumbs/Asset.ashx?width=420&height=420&assetId=111312153401482"
+h.Image = "https://www.roblox.com/Thumbs/Asset.ashx?width=420&height=420&assetId=80660779696488"
 i.Name = "Base"
 i.Parent = g
-i.BackgroundColor3 = Color3.fromRGB(85, 0, 0)
+i.BackgroundColor3 = Color3.fromRGB(110, 4, 8)
 i.BorderSizePixel = 0
 i.Position = UDim2.new(0, 0, 0.800000012, 0)
 i.Size = UDim2.new(1, 0, 0, 10)
 i.Image = "rbxassetid://2851926732"
-i.ImageColor3 = Color3.fromRGB(85, 0, 0)
+i.ImageColor3 = Color3.fromRGB(110, 4, 8)
 i.ScaleType = Enum.ScaleType.Slice
 i.SliceCenter = Rect.new(12, 12, 12, 12)
 j.Name = "Top"
@@ -168,7 +168,7 @@ j.BackgroundTransparency = 1
 j.Position = UDim2.new(0, 0, 0, -5)
 j.Size = UDim2.new(1, 0, 0, 10)
 j.Image = "rbxassetid://2851926732"
-j.ImageColor3 = Color3.fromRGB(138, 3, 3)
+j.ImageColor3 = Color3.fromRGB(165, 8, 15)
 j.ScaleType = Enum.ScaleType.Slice
 j.SliceCenter = Rect.new(12, 12, 12, 12)
 k.Name = "Tabs"
@@ -197,7 +197,7 @@ m.Position = UDim2.new(0, 15, 0, 30)
 m.Size = UDim2.new(1, -30, 0, 25)
 m.Visible = false
 m.Image = "rbxassetid://2851929490"
-m.ImageColor3 = Color3.fromRGB(138, 3, 3)
+m.ImageColor3 = Color3.fromRGB(165, 8, 15)
 m.ScaleType = Enum.ScaleType.Slice
 m.SliceCenter = Rect.new(4, 4, 4, 4)
 n.Name = "TabScrolling"
@@ -219,8 +219,8 @@ p.FillDirection = Enum.FillDirection.Horizontal
 p.SortOrder = Enum.SortOrder.LayoutOrder
 p.Padding = UDim.new(0, 2)
 q.Parent = m
-q.BackgroundColor3 = Color3.fromRGB(85, 0, 0)
-q.BorderColor3 = Color3.fromRGB(138, 3, 3)
+q.BackgroundColor3 = Color3.fromRGB(110, 4, 8)
+q.BorderColor3 = Color3.fromRGB(165, 8, 15)
 q.BorderSizePixel = 0
 q.Position = UDim2.new(0, 0, 1, 0)
 q.Size = UDim2.new(1, 0, 0, 2)
@@ -240,7 +240,7 @@ t.BorderSizePixel = 0
 t.Size = UDim2.new(1, 0, 0, 20)
 t.ZIndex = 2
 t.Font = Enum.Font.FredokaOne
-t.PlaceholderColor3 = Color3.fromRGB(220, 110, 110)
+t.PlaceholderColor3 = Color3.fromRGB(255, 140, 145)
 t.PlaceholderText = "Input Text"
 t.Text = ""
 t.TextColor3 = Color3.new(1, 1, 1)
@@ -281,7 +281,7 @@ x.BackgroundColor3 = Color3.new(1, 1, 1)
 x.BackgroundTransparency = 1
 x.Size = UDim2.new(0, 0, 0, 20)
 x.Image = "rbxassetid://2851929490"
-x.ImageColor3 = Color3.fromRGB(138, 3, 3)
+x.ImageColor3 = Color3.fromRGB(165, 8, 15)
 x.ScaleType = Enum.ScaleType.Slice
 x.SliceCenter = Rect.new(4, 4, 4, 4)
 y.Name = "Value"
@@ -364,11 +364,10 @@ G.Size = UDim2.new(1, 0, 1, 0)
 G.ZIndex = 3
 G.CanvasSize = UDim2.new(0, 0, 0, 0)
 G.ScrollBarThickness = 6
-G.ScrollBarImageColor3 = Color3.fromRGB(138, 3, 3)
+G.ScrollBarImageColor3 = Color3.fromRGB(165, 8, 15)
 G.ScrollBarImageTransparency = 0.3
 H.Parent = G
 H.SortOrder = Enum.SortOrder.LayoutOrder
--- ID de recurso solicitado: rbxassetid://124654345783896 (H es UIListLayout y no tiene propiedad Image; asígnalo a un ImageLabel/ImageButton si deseas mostrarlo)
 I.Name = "TextButton_Roundify_4px"
 I.Parent = D
 I.BackgroundColor3 = Color3.new(1, 1, 1)
@@ -380,7 +379,7 @@ I.ScaleType = Enum.ScaleType.Slice
 I.SliceCenter = Rect.new(4, 4, 4, 4)
 J.Name = "TabButton"
 J.Parent = c
-J.BackgroundColor3 = Color3.fromRGB(85, 0, 0)
+J.BackgroundColor3 = Color3.fromRGB(110, 4, 8)
 J.BackgroundTransparency = 1
 J.BorderSizePixel = 0
 J.Position = UDim2.new(0.185185179, 0, 0, 0)
@@ -396,7 +395,7 @@ K.BackgroundColor3 = Color3.new(1, 1, 1)
 K.BackgroundTransparency = 1
 K.Size = UDim2.new(1, 0, 1, 0)
 K.Image = "rbxassetid://2851929490"
-K.ImageColor3 = Color3.fromRGB(85, 0, 0)
+K.ImageColor3 = Color3.fromRGB(110, 4, 8)
 K.ScaleType = Enum.ScaleType.Slice
 K.SliceCenter = Rect.new(4, 4, 4, 4)
 L.Name = "Folder"
@@ -411,7 +410,7 @@ L.ScaleType = Enum.ScaleType.Slice
 L.SliceCenter = Rect.new(4, 4, 4, 4)
 M.Name = "Button"
 M.Parent = L
-M.BackgroundColor3 = Color3.fromRGB(85, 0, 0)
+M.BackgroundColor3 = Color3.fromRGB(110, 4, 8)
 M.BackgroundTransparency = 1
 M.BorderSizePixel = 0
 M.Size = UDim2.new(1, 0, 0, 20)
@@ -427,7 +426,7 @@ N.BackgroundColor3 = Color3.new(1, 1, 1)
 N.BackgroundTransparency = 1
 N.Size = UDim2.new(1, 0, 1, 0)
 N.Image = "rbxassetid://2851929490"
-N.ImageColor3 = Color3.fromRGB(85, 0, 0)
+N.ImageColor3 = Color3.fromRGB(110, 4, 8)
 N.ScaleType = Enum.ScaleType.Slice
 N.SliceCenter = Rect.new(4, 4, 4, 4)
 O.Name = "Toggle"
@@ -472,7 +471,7 @@ U.BorderSizePixel = 0
 U.Size = UDim2.new(1, 0, 1, 1)
 U.CanvasSize = UDim2.new(0, 0, 0, 0)
 U.ScrollBarThickness = 6
-U.ScrollBarImageColor3 = Color3.fromRGB(138, 3, 3)
+U.ScrollBarImageColor3 = Color3.fromRGB(165, 8, 15)
 V.Name = "Source"
 V.Parent = U
 V.BackgroundColor3 = Color3.new(1, 1, 1)
@@ -571,7 +570,7 @@ a1.Size = UDim2.new(1, 0, 1, 0)
 a1.ZIndex = 4
 a1.Font = Enum.Font.FredokaOne
 a1.Text = ""
-a1.TextColor3 = Color3.new(1, 0.776471, 0)
+a1.TextColor3 = Color3.fromRGB(220, 40, 45)
 a1.TextSize = 15
 a1.TextXAlignment = Enum.TextXAlignment.Left
 a1.TextYAlignment = Enum.TextYAlignment.Top
@@ -667,7 +666,7 @@ ab.BackgroundColor3 = Color3.new(1, 1, 1)
 ab.BackgroundTransparency = 1
 ab.Size = UDim2.new(1, 0, 1, 0)
 ab.Image = "rbxassetid://2851929490"
-ab.ImageColor3 = Color3.fromRGB(85, 0, 0)
+ab.ImageColor3 = Color3.fromRGB(110, 4, 8)
 ab.ImageTransparency = 0.5
 ab.ScaleType = Enum.ScaleType.Slice
 ab.SliceCenter = Rect.new(4, 4, 4, 4)
@@ -684,7 +683,7 @@ ac.TextSize = 14
 ac.TextXAlignment = Enum.TextXAlignment.Left
 ad.Name = "Button"
 ad.Parent = c
-ad.BackgroundColor3 = Color3.fromRGB(85, 0, 0)
+ad.BackgroundColor3 = Color3.fromRGB(110, 4, 8)
 ad.BackgroundTransparency = 1
 ad.BorderSizePixel = 0
 ad.Size = UDim2.new(0, 91, 0, 20)
@@ -699,7 +698,7 @@ ae.BackgroundColor3 = Color3.new(1, 1, 1)
 ae.BackgroundTransparency = 1
 ae.Size = UDim2.new(1, 0, 1, 0)
 ae.Image = "rbxassetid://2851929490"
-ae.ImageColor3 = Color3.fromRGB(85, 0, 0)
+ae.ImageColor3 = Color3.fromRGB(110, 4, 8)
 ae.ScaleType = Enum.ScaleType.Slice
 ae.SliceCenter = Rect.new(4, 4, 4, 4)
 af.Name = "DropdownButton"
@@ -751,7 +750,7 @@ aj.BackgroundColor3 = Color3.new(1, 1, 1)
 aj.BackgroundTransparency = 1
 aj.Size = UDim2.new(1, 0, 1, 0)
 aj.Image = "rbxassetid://2851929490"
-aj.ImageColor3 = Color3.fromRGB(85, 0, 0)
+aj.ImageColor3 = Color3.fromRGB(110, 4, 8)
 aj.ScaleType = Enum.ScaleType.Slice
 aj.SliceCenter = Rect.new(4, 4, 4, 4)
 ak.Name = "Windows"
@@ -931,7 +930,7 @@ function bd:AddWindow(bi, bj)
     bi = tostring(bi or "New Window")
     bj = typeof(bj) == "table" and bj or a
     bj.tween_time = bj.tween_time or 0.1
-    bj.title_bar = bj.title_bar or {Color3.fromRGB(138, 3, 3)}
+    bj.title_bar = bj.title_bar or {Color3.fromRGB(165, 8, 15)}
     if typeof(bj.title_bar) == "Color3" then
         bj.title_bar = {bj.title_bar}
     end
@@ -986,8 +985,8 @@ function bd:AddWindow(bi, bj)
     winGradient.Parent = e
     winGradient.Rotation = 45
     winGradient.Color = ColorSequence.new({
-        ColorSequenceKeypoint.new(0, Color3.fromRGB(138, 3, 3)),
-        ColorSequenceKeypoint.new(1, Color3.fromRGB(85, 0, 0))
+        ColorSequenceKeypoint.new(0, Color3.fromRGB(165, 8, 15)),
+        ColorSequenceKeypoint.new(1, Color3.fromRGB(110, 4, 8))
     })
     e.ImageTransparency = bj.background_transparency
     do
@@ -1243,7 +1242,7 @@ function bd:AddWindow(bi, bj)
             c1.BackgroundTransparency = 1
             c1.BorderSizePixel = 0
             c1.ScrollBarThickness = 6
-            c1.ScrollBarImageColor3 = Color3.fromRGB(138, 3, 3)
+            c1.ScrollBarImageColor3 = Color3.fromRGB(165, 8, 15)
             c1.ScrollBarImageTransparency = 0.3
             c1.ScrollingEnabled = true
             c1.ScrollingDirection = Enum.ScrollingDirection.Y
@@ -1472,7 +1471,7 @@ function bd:AddWindow(bi, bj)
                     cz.ImageTransparency = bj.title_bar_transparency or 0
                     aH(cz, bj.title_bar, 0)
                     cy.TextColor3 = Color3.new(1, 1, 1)
-                    cy.PlaceholderColor3 = Color3.fromRGB(220, 110, 110)
+                    cy.PlaceholderColor3 = Color3.fromRGB(255, 140, 145)
                     cy.FocusLost:Connect(
                         function(cA)
                             if cA and #cy.Text > 0 then
